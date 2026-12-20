@@ -6,7 +6,7 @@ A real-time network intrusion detection system that pairs **Snort** signature ma
 
 > Course project: *Engineering Design Process & Tools* (2025/2026)
 > Author: **Lama Al-Zahrani**
-> Full design report: [`Hybrid-NIDS-Report.pdf`](Hybrid-NIDS-Report.pdf)
+> Full design report: [Project Report (PDF)](DD1.pdf)
 
 ---
 
